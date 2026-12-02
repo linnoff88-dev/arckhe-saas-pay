@@ -12,7 +12,7 @@ banco → email/magic link).
 ## Escopo
 
 1. **App Next.js real na raiz** (App Router), nêo só `examples/` soltos:
-   - `app/page.tsx` — página de preços (reaproveita o design de `pay.ARCKHÉ.pro`,
+   - `app/page.tsx` — página de preços (reaproveita o design de `pay.ARCKHÉ AI`,
      ver `ARCKHÉpro-mono/apps/pay`).
    - `app/api/asaas/webhook/route.ts` — webhook completo, sem placeholders.
    - `app/auth/callback/route.ts` — callback do magic link.
