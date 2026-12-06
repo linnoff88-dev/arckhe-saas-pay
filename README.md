@@ -1,4 +1,4 @@
-[![arckhe-saas-pay — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-saas-pay/)
+[![arckhe-saas-pay — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-saas-pay/guia/)
 
 # saas-pay
 
@@ -6,7 +6,7 @@ Kit de referência **copiar-e-colar** para montar o pagamento de um SaaS/comunid
 em Next.js (App Router) com **Asaas** (PIX, cartão de crédito à vista ou parcelado,
 boleto) + liberação de acesso automática, e **login sem senha via magic link**
 (Supabase Auth). É a extração documentada de como isso foi implementado em produção
-nos projetos ARCKHÉ AI (`pay.https://linnoff88-dev.github.io/arckhe-saas-pay`, `https://linnoff88-dev.github.io/arckhe-saas-pay`, `arckheonline`) — sem nenhum dado
+nos projetos ARCKHÉ AI (`pay.https://linnoff88-dev.github.io/arckhe-saas-pay/guia/, `https://linnoff88-dev.github.io/arckhe-saas-pay/guia/, `arckheonline`) — sem nenhum dado
 real de conta, chave ou domínio.
 
 ## 📖 Guia de uso
@@ -166,7 +166,7 @@ cobrar — só precisa do webhook pra liberar o acesso (seção 5).
 CPF, e vínculo direto com o `userId` logado via `externalReference`.
 
 Este repo documenta e dá exemplo dos dois, mas o **Link de Pagamento (A)** é o que
-recomendamos pra começar — é o que foi usado no `pay.https://linnoff88-dev.github.io/arckhe-saas-pay` (ver
+recomendamos pra começar — é o que foi usado no `pay.https://linnoff88-dev.github.io/arckhe-saas-pay/guia/ (ver
 `examples/pricing-page.tsx`).
 
 ## 5. Webhook: liberar o acesso automaticamente
@@ -378,5 +378,5 @@ examples/
 
 ---
 
-Extraído e adaptado dos projetos ARCKHÉ AI (`pay.https://linnoff88-dev.github.io/arckhe-saas-pay`, `https://linnoff88-dev.github.io/arckhe-saas-pay`, `arckheonline`).
+Extraído e adaptado dos projetos ARCKHÉ AI (`pay.https://linnoff88-dev.github.io/arckhe-saas-pay/guia/, `https://linnoff88-dev.github.io/arckhe-saas-pay/guia/, `arckheonline`).
 Sem chaves, domínios ou dados reais — troque tudo antes de usar em produção.
